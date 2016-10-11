@@ -1,1 +1,0 @@
-![](C:\Users\컴공\Desktop\캡쳐)
