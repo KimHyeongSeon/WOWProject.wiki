@@ -1,1 +1,1 @@
-WOWProject 위키에 오신 것을 환영합니다.
+http://blog.naver.com/PostView.nhn?blogId=wcwtmt&logNo=10172917569
