@@ -1,1 +1,5 @@
-Welcome to the WOWProject wiki!
+WOWProject wiki에 오신 것을 환영합니다.
+
+이 위키는 누구든지 이용할 수 있습니다.
+
+위키수정권한은 팀원들 모두에게 있습니다.
